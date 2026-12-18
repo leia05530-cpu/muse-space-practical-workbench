@@ -1,0 +1,8 @@
+{
+  "description": "工作台主页：委托派发、SNS直达、新闻日程、书签摘要、掲示板汇总。",
+  "entry": "client/dist/index.html",
+  "name": "实用工作台主页",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "practical-workbench"
+}
